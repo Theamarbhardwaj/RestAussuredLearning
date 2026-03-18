@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="D:/Projects/IntelliJ/RestAssuredPractice/RestAssured">
+        <classes>
+            <class name="com.restAssured.basics.GetUsersTest">
+                <methods>
+                    <include name="getUsersList"/>
+                    <include name="getUsersListAndExtractUserId"/>
+                    <include name="getUsersResponseAsString"/>
+                    <include name="getUsersResponseAsMap"/>
+                    <include name="getUsersUsingJsonPath"/>
+                    <include name="userResponseAsPojo"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
